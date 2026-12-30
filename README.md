@@ -59,7 +59,7 @@ Currently an **Investment Data Specialist at Utmost Services Ireland**, building
 - Redis caching and per-key rate limiting protect read and write paths
 - Row-level validation reports exactly which rows were skipped and why; Decimal money handling and transactional upserts protect financial data
 - Median uncached holdings-list latency cut from **44.3 ms to 8.4 ms** in a local benchmark on about 100,000 synthetic rows
-- **165+ automated tests**; LLM-based PDF extraction is in progress, with accuracy measured against known answers
+- **171 automated tests**; LLM-based PDF extraction is in progress, with accuracy measured against known answers
 
 ### 🤖 Applied AI Project
 
